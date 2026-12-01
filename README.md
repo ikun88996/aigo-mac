@@ -3,7 +3,21 @@
 AIGO（爱国者/星璨、冰魄系列水冷与机箱屏）官方只提供 Windows 客户端 `AIGO.exe`（Electron + NSIS）。
 本仓库记录**逆向过程**与**让原 Windows 构建在 macOS 上跑起来**所需的全部适配代码：屏幕能显示主题、能推参数、能实时刷新。
 
-> 不含上游二进制。仓库只有逆向结论、协议文档与适配层源码，运行时需自备官方 `AIGO_1.5.8.exe`。
+> 源码仓库不含上游二进制。仓库只有逆向结论、协议文档与适配层源码。
+
+## 直接下载现成 App
+
+**[⬇ AIGO-1.5.8-macOS-x64.dmg](https://github.com/ikun88996/aigo-mac/releases/download/v1.5.8-macos/AIGO-1.5.8-macOS-x64.dmg)** · 291 MB · Intel Mac / macOS 12+
+
+打开 DMG，把 `AIGO.app` 拖进 `Applications`。首次启动被 Gatekeeper 拦时，右键 → 打开；或执行：
+
+```bash
+xattr -dr com.apple.quarantine /Applications/AIGO.app
+```
+
+SHA-256 `55a00d7c3241e015ec9c653982e05894ce8aa3bef44ff5d4a6f4f96989613cda`
+
+> 该包是原 Windows 构建 + 本报仓库适配层的重新打包（ad-hoc 签名，未公证）。仅用于个人已购买设备的兼容性使用；上游版权归 AIGO 所有。
 
 ## 成果
 
