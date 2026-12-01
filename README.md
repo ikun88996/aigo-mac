@@ -63,6 +63,15 @@ checksum = (len_hi + len_lo + Σpayload) & 0xFF
 请求首行 `<METHOD> <command> <version>`，之后是 `Key=Value` 头，空行后接 body。
 **响应首行是 `<echoed-version> <statusCode>`，不含 method 和 command** —— 这一点踩过坑：把响应写成 `POST conn 1` 会让解析器 `parseInt("POST")` 得 NaN，报 `Protocol version not match`。
 
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [PROTOCOL.md](docs/PROTOCOL.md) | **HID 私有协议完整规格**：帧格式、校验和算法、21 条命令表、状态字段释义，含真机抓到的完整请求/响应样例 |
+| [REVERSE-ENGINEERING.md](docs/REVERSE-ENGINEERING.md) | 逆向全过程：解包、asar 头格式、`.jsc` 字节码加载机制、版本锁定方法，以及 **4 条走不通的路** |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | 适配层设计：加载顺序与原因、三层替换策略、13 项数据来源映射、渲染层契约 |
+| [INSTALL.md](docs/INSTALL.md) | 安装与首次启动排错 |
+
 ## 仓库结构
 
 ```
