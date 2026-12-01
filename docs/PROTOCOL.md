@@ -77,7 +77,7 @@ POST conn 1\r\n\r\n
 {
   "OS":"RTOS","project":"C03P08S0400",
   "version":{"app":"V1.0.7","firmware":"V1.0.7","sdk":"V1.3.2","hardware":"V1.0"},
-  "space":696,"brightness":255,"degree":180,"sn":"BYZL78DAD08025634B23",
+  "space":696,"brightness":255,"degree":180,"sn":"BYZL##############34B23",
   "osdState":0,"mode":0,"logo":0,"timeout":60,"bootFinish":1,"background":[],
   "displayInSleep":0,"presetThemeId":0,"sleepClockId":0,"realtimeDisplay":1,
   "softwareRotate":0,"calculateDegree":0,"resumeShowLogo":0,
