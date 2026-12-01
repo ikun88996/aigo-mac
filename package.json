@@ -1,0 +1,25 @@
+{
+  "name": "aigo-mac",
+  "version": "1.5.8",
+  "description": "AIGO 水冷屏 / 机箱屏的 macOS 适配层与协议逆向",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "aigo": "tools/aigo.mjs"
+  },
+  "files": [
+    "docs",
+    "src",
+    "tools"
+  ],
+  "keywords": ["aigo", "hid", "macos", "water-cooler", "reverse-engineering"],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "node-hid": "^3.1.2"
+  },
+  "peerDependenciesMeta": {
+    "node-hid": { "optional": true }
+  }
+}

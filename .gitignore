@@ -1,0 +1,18 @@
+# 上游商业软件与解包产物，不入库
+aigo-re/
+extract/
+rt/
+*.app/
+*.dmg
+*.exe
+*.7z
+*.asar
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+
+# macOS
+.DS_Store
