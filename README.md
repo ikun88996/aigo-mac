@@ -17,7 +17,7 @@ xattr -dr com.apple.quarantine /Applications/AIGO.app
 
 SHA-256 `55a00d7c3241e015ec9c653982e05894ce8aa3bef44ff5d4a6f4f96989613cda`
 
-> 该包是原 Windows 构建 + 本报仓库适配层的重新打包（ad-hoc 签名，未公证）。仅用于个人已购买设备的兼容性使用；上游版权归 AIGO 所有。
+> 该包是原 Windows 构建 + 本仓库适配层的重新打包（ad-hoc 签名，未公证）。仅用于个人已购买设备的兼容性使用；上游版权归 AIGO 所有。
 
 ## 成果
 
